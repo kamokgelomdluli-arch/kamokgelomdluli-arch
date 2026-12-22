@@ -1,4 +1,4 @@
-Removed the project table. I've kept the rest of your profile intact.
+
 
 
 
